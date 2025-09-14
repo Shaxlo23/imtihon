@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.img1{
+    width: 81px;
+height: 28px;
+}
+.container{
+    width: 940px;
+height: 89px;
+border-bottom-width: 1px;
+display:flex ;
+gap: 60px;
+}
+.bigbox{
+    margin-left: 50px;
+}
+.box1{
+    width: 234px;
+height: 24px;
+gap: 30px;
+display: flex;
+padding-top: 10px;
+font-size: 30px;
+}
+.img2{
+width: 200px;
+height: 51px;
+gap: 10px;
+border-radius: 6px;
+padding-top: 12px;
+padding-bottom: 12px;
+padding-left: 90px;
+margin-left: 660px;
+}
+.img2{
+display: flex;
+justify-content: end;
+}
+.text{
+font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 56px;
+width: 550px;
+height: 234px;
+}
+.bigbox2{
+    padding-left: 40px;
+    display: flex;
+    gap: 200px;
+}
+.input1{
+    width: 168px;
+height: 59px;
+gap: 10px;
+border-radius: 6px;
+padding-right: 40px;
+padding-bottom: 20px;
+padding-left: 40px;
+background-color: #1AAB7B;
+font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 120%;
+letter-spacing: 0px;
+text-align: center;
+
+
+}
+.bigbox4{
+    width: 1345px;
+height: 938px;
+opacity: 1;
+background: #c2cfdc;
+display: flex;
+flex-wrap:wrap ;
+}
+.text1{
+    width: 383px;
+height: 0.88px;
+font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 36px;
+margin-left: 490px;
+}
+.iframe1{
+}
+.box5{
+    width: 384px;
+height: 358px;
+border-radius: 6px;
+background-color: #1AAB7B;
+color: #FFFFFF;
+}
+.p2{
+    width: 217px;
+height: 45px;
+opacity: 1;
+font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 40px;
+text-align: center;
+}
+
+.box6{
+    width: 384px;
+height: 358px;
+border-radius: 6px;
+background-color: #F2F4F6;
+
+}
+
+.biigbox{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-left: 50px;
+}
+.p3{
+    font-size: 17px;
+    line-height: 30px;
+    padding-top: 50px;
+}
+.p5{
+    font-size: x-large;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+.h21{
+    width: 411px;
+height: 100px;
+font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+}
+.box7{
+    
+    padding-left: 80px;
+}
+.img5{
+    width: 1216px;
+height: 515px;
+border-radius: 6px;
+}
+.img6{
+width: 1300px;
+}
